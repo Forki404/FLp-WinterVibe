@@ -2,7 +2,7 @@
   "id": "snowfall_plugin",
   "name": "Снегопад",
   "version": "1.0.0",
-  "author": "WinterVibe",
+  "author": "Forki404",
   "description": "Падающие снежинки поверх интерфейса лаунчера. Скорость и плотность снегопада настраиваются в разделе «Снегопад».",
   "entry": "main.py",
   "api_version": 1
